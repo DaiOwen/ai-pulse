@@ -5,10 +5,51 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 21 Nov 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 20:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+      <title>🌙 晚间版 — 2026-11-22（8万条群聊消息做成考卷：腾讯元宝×KCL + 刚刚，DeepSeek V1作者创业项目 + Signal restricts mob）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-11-22-evening.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-11-22-evening.html</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>8万条群聊消息做成考卷：腾讯元宝×KCL发布首个基于群聊构建的Agent记忆基准（量子位）</li>
+        <li>美国AI音乐巨头进军视频生成，底层模型来自中国MiniMax（量子位）</li>
+        <li>昇腾算力训出了双榜SOTA的具身世界模型，华为云这次想把整套底座开放出来（量子位）</li>
+        <li>5499 元起，“首款为 AI 而生的鸿蒙手机”华为星芒 OSTA O1 Pro 阔直板正式发布（IT之家）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>AWS local emulator created by AI agents（Hacker News）</li>
+        <li>AI as a Lifestyle Choice（Hacker News）</li>
+        <li>AI Supply Chain Security: What Canary Tokens Found（Hacker News）</li>
+        <li>AiDotNet – Comprehensive AI/ML Framework for .NET（Hacker News）</li>
+        <li>GitHub Trending: wshobson /
+
+      agents（GitHub Trending）</li>
+        <li>GitHub Trending: apache /
+
+      airflow（GitHub Trending）</li>
+        <li>GitHub Trending: vllm-project /
+
+      vllm-ascend（GitHub Trending）</li>
+        </ul>
+        <h3>🌍 海外参考</h3><ul>
+        <li>Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance（TechCrunch）</li>
+        <li>Here are the top AI agents that can live in your text messages（TechCrunch）</li>
+        <li>Is selling an AI version of your face to this microdrama startup the future of Hollywood?（TechCrunch）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>刚刚，DeepSeek V1作者创业项目曝光：开源Agent（量子位）</li>
+        <li>反超Gemini之后，Karpo新作再开源，浏览器Agent速效双赢（量子位）</li>
+        <li>A社数学家用Claude又证明另一千禧难题，逼出一份写了12年的940页纯人类手稿（量子位）</li>
+        <li>具身机器人进入真机时代，华为云CloudRobo开始组队发力了（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>🌙 晚间版 — 2026-11-21（安谋科技深度解析Arm Cortex-M + 刚刚，DeepSeek V1作者创业项目 + Anthropic&#8217;s 7 ）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-11-21-evening.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-11-21-evening.html</guid>
@@ -376,45 +417,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>🌙 晚间版 — 2026-11-12（低调追赶的文心，一口气打出了快、省、开源 + 英伟达机器人开源撞上Fable 5.2发 + Jensen Huang accused）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-11-12-evening.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-11-12-evening.html</guid>
-      <pubDate>Thu, 12 Nov 2026 20:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>低调追赶的文心，一口气打出了快、省、开源三张牌（雷锋网）</li>
-        <li>突发！黄仁勋被曝与高管有新婚外情，英伟达启动罢免，猎头已物色其接班人；百度发布文心全新开源模型；余承东官宣华为子品牌「星芒」（雷锋网）</li>
-        </ul>
-        <h3>💼 应用落地</h3><ul>
-        <li>从芯片到千比特整机，超导量子计算还有一场硬仗（量子位）</li>
-        <li>和大疆抢食，这家公司做了台桌面摄影机器人（雷锋网）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>AI is getting smarter. Are we thinking better?（Hacker News）</li>
-        <li>What benefit does a San Francisco HQ offer if you are not a frontier AI lab?（Hacker News）</li>
-        <li>Job Finding and Unemployment in the Age of AI（Hacker News）</li>
-        <li>Why AI Coding Agents Lose Context After the PR, and How to Keep It（Hacker News）</li>
-        <li>GitHub Trending: homeassistant-ai /
 
-      ha-mcp（GitHub Trending）</li>
-        <li>GitHub Trending: soxoj /
-
-      maigret（GitHub Trending）</li>
-        </ul>
-        <h3>🌍 海外参考</h3><ul>
-        <li>Jensen Huang accused of having another affair — with an Nvidia exec（TechCrunch）</li>
-        <li>Meta is losing its longtime head of  infrastructure（TechCrunch）</li>
-        <li>CoreWeave turns to customer prepayments, shorter contracts to fund AI growth（TechCrunch）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>英伟达机器人开源撞上Fable 5.2发布！Jim Fan：不是寒冬是夏天（量子位）</li>
-        <li>从“一脑多机”到“一脑多手”，蚂蚁灵波开源LingBot-Touch触觉基础模型（量子位）</li>
-        <li>Agent自演进驶入“双轨时代”！openJiuwen首发TTSE经验学习框架（量子位）</li>
-        <li>成立四个月，融资过亿美金：TensorWorld物原科技要跑通“物理真实”路线（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
