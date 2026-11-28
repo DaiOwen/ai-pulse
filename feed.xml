@@ -5,10 +5,56 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 27 Nov 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <item>
+      <title>🌙 晚间版 — 2026-11-28（蚂蚁灵波发布LingBot-Map 2. + 亏贼！卡帕西用Claude搓出“美国版《 + 20个AI Agents组队，4天狂跑3 + OpenAI says heavy Ch）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-11-28-evening.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-11-28-evening.html</guid>
+      <pubDate>Sat, 28 Nov 2026 20:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准（量子位）</li>
+        <li>小米汽车世界模型 2.0 发布，已在实际业务场景中落地（IT之家）</li>
+        <li>Anthropic 放出 Claude Ship：内部 PR 合并量 3 个月翻倍，回滚比例下降超 40%（雷锋网）</li>
+        </ul>
+        <h3>🛠️ 工具 & 部署</h3><ul>
+        <li>20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩（量子位）</li>
+        </ul>
+        <h3>💼 应用落地</h3><ul>
+        <li>具微科技高交会双新品首秀，全栈方案破解工业机器人连续作业难题（雷锋网）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>Zero-egress ~0.04ms 6-layer deterministic firewall for AI agent payouts（Hacker News）</li>
+        <li>To Think or Not to Think: AI tools and the loss of engineering fundamentals（Hacker News）</li>
+        <li>Cory Doctorow: Taylorism and AI's shared sales-pitch（Hacker News）</li>
+        <li>AI labs sitting on 'bombshell' revelations, experts warn（Hacker News）</li>
+        <li>GitHub Trending: wshobson /
+
+      agents（GitHub Trending）</li>
+        <li>GitHub Trending: apache /
+
+      airflow（GitHub Trending）</li>
+        <li>GitHub Trending: vllm-project /
+
+      vllm-ascend（GitHub Trending）</li>
+        </ul>
+        <h3>🌍 海外参考</h3><ul>
+        <li>OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work（TechCrunch）</li>
+        <li>Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’（TechCrunch）</li>
+        <li>Want to buy your kid an AI toy this Christmas? Not in New York（TechCrunch）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛（量子位）</li>
+        <li>DeepSeek APP突然更新账单，网友：要收费了？（量子位）</li>
+        <li>具身公司抱团回应：通用大模型跨维打击？没那么简单（量子位）</li>
+        <li>人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>🌙 晚间版 — 2026-11-27（蚂蚁灵波发布LingBot-Map 2. + DeepSeek APP突然更新账单，网 + 20个AI Agents组队，4天狂跑3 + OpenAI says heavy Ch）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-11-27-evening.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-11-27-evening.html</guid>
@@ -389,37 +435,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>🌙 晚间版 — 2026-11-18（材料科学智能体MatOS正式开源！大幅提 + Windows 收集用户计算机安装的编程 + Amazon and Google wi）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-11-18-evening.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-11-18-evening.html</guid>
-      <pubDate>Wed, 18 Nov 2026 20:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🛠️ 工具 & 部署</h3><ul>
-        <li>Windows 收集用户计算机安装的编程智能体和开发工具（Solidot）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>Show HN: Murer AI – Single Platform Multiple Models（Hacker News）</li>
-        <li>AI is killing All About Berlin（Hacker News）</li>
-        <li>AI asked 'better questions' than KPMG accountants in pilot audit（Hacker News）</li>
-        <li>Ask HN: Should we shut down current AI strategy? Vent Your Heart Out（Hacker News）</li>
-        <li>GitHub Trending: vstorm-co /
 
-      agenticos（GitHub Trending）</li>
-        </ul>
-        <h3>🌍 海外参考</h3><ul>
-        <li>Amazon and Google will together own nearly 30% of Anthropic after its IPO（TechCrunch）</li>
-        <li>Nvidia says its open source AI strategy remains intact after Jensen Huang&#8217;s exit（TechCrunch）</li>
-        <li>Google joins the tech outage trend by announcing it&#8217;s not having one（TechCrunch）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>材料科学智能体MatOS正式开源！大幅提高材料研发任务成功率（量子位）</li>
-        <li>英伟达AMD首次联手押注！Genesis完成A轮融资，估值超230亿（量子位）</li>
-        <li>GPT-6.2 Astra和Sol王炸双发！3D又危了（量子位）</li>
-        <li>睿尔曼智能郑随兵：质量、经济性、稳定性是机器人落地三大标准（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
