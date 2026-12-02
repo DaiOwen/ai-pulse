@@ -5,10 +5,51 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <item>
+      <title>🌙 晚间版 — 2026-12-02（OmAI联汇再获资本青睐完成新一轮融资， + 让物理AI走进车间，亿脑万象工业大模型在 + You can now use Clau）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-02-evening.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-02-evening.html</guid>
+      <pubDate>Wed, 02 Dec 2026 20:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型（量子位）</li>
+        <li>万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”（量子位）</li>
+        <li>亚马逊发布其首个开放权重模型 Ergo（Solidot）</li>
+        <li>手机、PC、汽车之后，开源鸿蒙迎来两轮电动的新考题（钛媒体）</li>
+        <li>国产算力换挡提速：DeepSeek 开源生产级华为昇腾推理代码，实现全球第一梯队低延迟和经济性（IT之家）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>A finance team should set and optimize an AI budget（Hacker News）</li>
+        <li>AI x BIO is not _just_ a data problem（Hacker News）</li>
+        <li>Frontier LLMs are native text-to-speech models（Hacker News）</li>
+        <li>GitHub Trending: wshobson /
+
+      agents（GitHub Trending）</li>
+        <li>GitHub Trending: apache /
+
+      airflow（GitHub Trending）</li>
+        <li>GitHub Trending: vllm-project /
+
+      vllm-ascend（GitHub Trending）</li>
+        </ul>
+        <h3>🌍 海外参考</h3><ul>
+        <li>You can now use Claude by talking to your Apple Watch（TechCrunch）</li>
+        <li>There&#8217;s a lot of open-source robotics data all of a sudden（TechCrunch）</li>
+        <li>Meta&#8217;s Muse Charm is officially on sale（TechCrunch）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>让物理AI走进车间，亿脑万象工业大模型在联合国全球首发（量子位）</li>
+        <li>物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0（量子位）</li>
+        <li>自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry（量子位）</li>
+        <li>密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>🌙 晚间版 — 2026-12-01（百川智能携手国家超算济南中心助力山东医疗 + 范式智能开源Phai-A1/Phai-M + OpenAI echoes Anthro）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-12-01-evening.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-01-evening.html</guid>
@@ -389,46 +430,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>🌙 晚间版 — 2026-11-22（8万条群聊消息做成考卷：腾讯元宝×KCL + 刚刚，DeepSeek V1作者创业项目 + Signal restricts mob）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-11-22-evening.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-11-22-evening.html</guid>
-      <pubDate>Sun, 22 Nov 2026 20:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>8万条群聊消息做成考卷：腾讯元宝×KCL发布首个基于群聊构建的Agent记忆基准（量子位）</li>
-        <li>美国AI音乐巨头进军视频生成，底层模型来自中国MiniMax（量子位）</li>
-        <li>昇腾算力训出了双榜SOTA的具身世界模型，华为云这次想把整套底座开放出来（量子位）</li>
-        <li>5499 元起，“首款为 AI 而生的鸿蒙手机”华为星芒 OSTA O1 Pro 阔直板正式发布（IT之家）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>AWS local emulator created by AI agents（Hacker News）</li>
-        <li>AI as a Lifestyle Choice（Hacker News）</li>
-        <li>AI Supply Chain Security: What Canary Tokens Found（Hacker News）</li>
-        <li>AiDotNet – Comprehensive AI/ML Framework for .NET（Hacker News）</li>
-        <li>GitHub Trending: wshobson /
 
-      agents（GitHub Trending）</li>
-        <li>GitHub Trending: apache /
-
-      airflow（GitHub Trending）</li>
-        <li>GitHub Trending: vllm-project /
-
-      vllm-ascend（GitHub Trending）</li>
-        </ul>
-        <h3>🌍 海外参考</h3><ul>
-        <li>Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance（TechCrunch）</li>
-        <li>Here are the top AI agents that can live in your text messages（TechCrunch）</li>
-        <li>Is selling an AI version of your face to this microdrama startup the future of Hollywood?（TechCrunch）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>刚刚，DeepSeek V1作者创业项目曝光：开源Agent（量子位）</li>
-        <li>反超Gemini之后，Karpo新作再开源，浏览器Agent速效双赢（量子位）</li>
-        <li>A社数学家用Claude又证明另一千禧难题，逼出一份写了12年的940页纯人类手稿（量子位）</li>
-        <li>具身机器人进入真机时代，华为云CloudRobo开始组队发力了（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
