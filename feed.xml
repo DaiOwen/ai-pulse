@@ -5,10 +5,39 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+      <title>☀️ 午间版 — 2026-12-04（认知成本降低74%，长程任务成功率达95 + 上海创智学院：一群学生，从零训出千亿级开 + The most important i）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-04-noon.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-04-noon.html</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布（量子位）</li>
+        <li>即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧&#8230;（量子位）</li>
+        <li>巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完；DeepSeek发布AI风险管理政策；特斯拉叫停车载AI芯片项目（雷锋网）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"（Hacker News）</li>
+        <li>Designs by Gestalt, the AI model that beat professional designers（Hacker News）</li>
+        <li>Afterimage – Local-only Rewind replacement for Mac, no cloud, no AI（Hacker News）</li>
+        <li>GitHub Trending: wshobson /
+
+      agents（GitHub Trending）</li>
+        <li>GitHub Trending: apache /
+
+      airflow（GitHub Trending）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>上海创智学院：一群学生，从零训出千亿级开源基模（量子位）</li>
+        <li>Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>🌅 早间版 — 2026-12-04（OmAI联汇再获资本青睐完成新一轮融资， + 上海创智学院：一群学生，从零训出千亿级开 + The most important i）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-12-04-morning.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-04-morning.html</guid>
@@ -383,46 +412,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>🌙 晚间版 — 2026-11-25（高德发布世界模型ABot-World 0 + 蚂蚁开源医疗健康预测模型，根据睡眠数据可 + Even the best AI age）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-11-25-evening.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-11-25-evening.html</guid>
-      <pubDate>Wed, 25 Nov 2026 20:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>高德发布世界模型ABot-World 0.5，支持构建音画同步、可实时重塑的AI物理世界（量子位）</li>
-        <li>蚂蚁OceanBase发布湖库一体AI数据平台OceanLake，CTO杨传辉解读三大能力（量子位）</li>
-        <li>蚂蚁OceanBase发布AI数据平台：统一管理多模态数据，为Agent提供业务上下文（雷锋网）</li>
-        <li>从“望闻问切”到开源模型，蚂蚁阿福加速打通AI健康服务闭环（雷锋网）</li>
-        <li>英伟达恢复黄仁勋CEO职务！黄仁勋重返公司总部，受到数百名员工迎接；DeepSeek最新估值或达6078亿元；蚂蚁开源医疗AI模型家族丨雷峰早报（雷锋网）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>Show HN: Lightscale AI – A language for LLMs to write business software（Hacker News）</li>
-        <li>The Confessions of an AI Fraud Kingpin（Hacker News）</li>
-        <li>Show HN: Open-source native AI harness that's trying to do less by default（Hacker News）</li>
-        <li>GitHub Trending: wshobson /
 
-      agents（GitHub Trending）</li>
-        <li>GitHub Trending: apache /
-
-      airflow（GitHub Trending）</li>
-        <li>GitHub Trending: vllm-project /
-
-      vllm-ascend（GitHub Trending）</li>
-        </ul>
-        <h3>🌍 海外参考</h3><ul>
-        <li>Even the best AI agents struggle with everyday life（TechCrunch）</li>
-        <li>Walmart teams up with Meta to bring Black Friday deals to AI agent Muse（TechCrunch）</li>
-        <li>Maple raises $5.3M to build AI products that protect your data, even from itself（TechCrunch）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>蚂蚁开源医疗健康预测模型，根据睡眠数据可预测未来六年150种疾病风险（量子位）</li>
-        <li>文心 5.5 Flash Preview正式开源，采用 Apache 2.0 协议（量子位）</li>
-        <li>蚂蚁OceanBase发布湖库一体AI数据平台OceanLake，核心引擎向全球开源（量子位）</li>
-        <li>Claude Opus 5.6灰测效果来了（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
