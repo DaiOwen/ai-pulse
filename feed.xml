@@ -5,10 +5,45 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+      <title>🌅 早间版 — 2026-12-04（OmAI联汇再获资本青睐完成新一轮融资， + 上海创智学院：一群学生，从零训出千亿级开 + The most important i）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-04-morning.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-04-morning.html</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型（量子位）</li>
+        <li>即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧&#8230;（量子位）</li>
+        <li>PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验（雷锋网）</li>
+        <li>国产算力换挡提速：DeepSeek 开源生产级华为昇腾推理代码，实现全球第一梯队低延迟和经济性（IT之家）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>What Bill Gates Expects from AI（Hacker News）</li>
+        <li>Mixpanel: AI agent now run more queries than humans do（Hacker News）</li>
+        <li>Assay: A monthly overlay journal for AIxScience（Hacker News）</li>
+        <li>GitHub Trending: wshobson /
+
+      agents（GitHub Trending）</li>
+        <li>GitHub Trending: apache /
+
+      airflow（GitHub Trending）</li>
+        </ul>
+        <h3>🌍 海外参考</h3><ul>
+        <li>The most important indicator in AI hasn&#8217;t turned red yet（TechCrunch）</li>
+        <li>Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling（TechCrunch）</li>
+        <li>Huang explains why Nvidia banned Megaspeed in June 2025（TechCrunch）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>上海创智学院：一群学生，从零训出千亿级开源基模（量子位）</li>
+        <li>物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>🌙 晚间版 — 2026-12-03（OmAI联汇再获资本青睐完成新一轮融资， + 物理AI数据供应迈向规模化，元点科技全球 + OpenAI reverses Curs）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-12-03-evening.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-03-evening.html</guid>
@@ -389,45 +424,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>🌙 晚间版 — 2026-11-24（蚂蚁OceanBase发布湖库一体AI数 + 文心 5.5 Flash Preview + Anthropic launches C）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-11-24-evening.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-11-24-evening.html</guid>
-      <pubDate>Tue, 24 Nov 2026 20:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>蚂蚁OceanBase发布湖库一体AI数据平台OceanLake，CTO杨传辉解读三大能力（量子位）</li>
-        <li>蚂蚁OceanBase发布AI数据平台：统一管理多模态数据，为Agent提供业务上下文（雷锋网）</li>
-        <li>从“望闻问切”到开源模型，蚂蚁阿福加速打通AI健康服务闭环（雷锋网）</li>
-        <li>英伟达恢复黄仁勋CEO职务！黄仁勋重返公司总部，受到数百名员工迎接；DeepSeek最新估值或达6078亿元；蚂蚁开源医疗AI模型家族丨雷峰早报（雷锋网）</li>
-        <li>5499 元起，“首款为 AI 而生的鸿蒙手机”华为星芒 OSTA O1 Pro 阔直板正式发布（IT之家）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>Show HN: Harny – AI coding agent for VSCodium/VS Code tuned for small/local LLMs（Hacker News）</li>
-        <li>Will AI Solve Biology?（Hacker News）</li>
-        <li>GitHub Trending: wshobson /
 
-      agents（GitHub Trending）</li>
-        <li>GitHub Trending: apache /
-
-      airflow（GitHub Trending）</li>
-        <li>GitHub Trending: vllm-project /
-
-      vllm-ascend（GitHub Trending）</li>
-        </ul>
-        <h3>🌍 海外参考</h3><ul>
-        <li>Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes（TechCrunch）</li>
-        <li>Supertake raises $20M to let AI agents turn your market predictions into stock portfolios（TechCrunch）</li>
-        <li>Google Search&#8217;s AI Mode can now tap into Drive and Wallet for more personalized responses（TechCrunch）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>文心 5.5 Flash Preview正式开源，采用 Apache 2.0 协议（量子位）</li>
-        <li>蚂蚁OceanBase发布湖库一体AI数据平台OceanLake，核心引擎向全球开源（量子位）</li>
-        <li>实测：1450亿参数塞进笔记本，每秒狂飙80+Token！国产端侧大模型杀疯了（量子位）</li>
-        <li>XROGO郑随兵：机器人不能只在视频里，终究要进入工厂“真干活”（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
