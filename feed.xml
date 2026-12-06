@@ -5,10 +5,52 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+      <title>🌙 晚间版 — 2026-12-06（因收到合规通知，“B 站空降助手”开源浏 + MSRA全新开源Agent框架，一个ba + OpenAI and Anthropic）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-06-evening.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-06-evening.html</guid>
+      <pubDate>Sun, 06 Dec 2026 20:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>因收到合规通知，“B 站空降助手”开源浏览器扩展宣布下架（IT之家）</li>
+        <li>国产算力换挡提速：DeepSeek 开源生产级华为昇腾推理代码，实现全球第一梯队低延迟和经济性（IT之家）</li>
+        <li>Google TurboQuant AI 压缩算法大幅减少大模型内存使用（Solidot）</li>
+        </ul>
+        <h3>📜 政策 & 合规</h3><ul>
+        <li>工信部起草人形机器人人机关系伦理标准（Solidot）</li>
+        </ul>
+        <h3>💼 应用落地</h3><ul>
+        <li>第九届全球人工智能与机器人大会（雷锋网）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>Show HN: AirMind – Zig and Metal Qwen4-35B engine and local agent for 16GB Macs（Hacker News）</li>
+        <li>Europe ain't gonna make it（Hacker News）</li>
+        <li>Apple can beat instinct and muse at the personal AI agents game（Hacker News）</li>
+        <li>GitHub Trending: unslothai /
+
+      unsloth（GitHub Trending）</li>
+        <li>GitHub Trending: Jakeschincariol /
+
+      instagram-agent-skill（GitHub Trending）</li>
+        </ul>
+        <h3>🌍 海外参考</h3><ul>
+        <li>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’（TechCrunch）</li>
+        <li>YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts（TechCrunch）</li>
+        <li>OpenAI&#8217;s annualized revenue reportedly hovers at $50B（TechCrunch）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness（量子位）</li>
+        <li>屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了（量子位）</li>
+        <li>撕碎算力封锁！深度实测MiniMax M4：3T开源旗舰硬刚硅谷（量子位）</li>
+        <li>DeepSeek爆改成循环Transformer！4张GPU就能循环8轮（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>🌙 晚间版 — 2026-12-05（国产算力换挡提速：DeepSeek 开源 + 屋漏偏逢暴雨！英伟达CUDA在GitHu + OpenAI&#8217;s annua）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-12-05-evening.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-05-evening.html</guid>
@@ -370,51 +412,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>🌙 晚间版 — 2026-11-28（蚂蚁灵波发布LingBot-Map 2. + 亏贼！卡帕西用Claude搓出“美国版《 + 20个AI Agents组队，4天狂跑3 + OpenAI says heavy Ch）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-11-28-evening.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-11-28-evening.html</guid>
-      <pubDate>Sat, 28 Nov 2026 20:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准（量子位）</li>
-        <li>小米汽车世界模型 2.0 发布，已在实际业务场景中落地（IT之家）</li>
-        <li>Anthropic 放出 Claude Ship：内部 PR 合并量 3 个月翻倍，回滚比例下降超 40%（雷锋网）</li>
-        </ul>
-        <h3>🛠️ 工具 & 部署</h3><ul>
-        <li>20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩（量子位）</li>
-        </ul>
-        <h3>💼 应用落地</h3><ul>
-        <li>具微科技高交会双新品首秀，全栈方案破解工业机器人连续作业难题（雷锋网）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>Zero-egress ~0.04ms 6-layer deterministic firewall for AI agent payouts（Hacker News）</li>
-        <li>To Think or Not to Think: AI tools and the loss of engineering fundamentals（Hacker News）</li>
-        <li>Cory Doctorow: Taylorism and AI's shared sales-pitch（Hacker News）</li>
-        <li>AI labs sitting on 'bombshell' revelations, experts warn（Hacker News）</li>
-        <li>GitHub Trending: wshobson /
 
-      agents（GitHub Trending）</li>
-        <li>GitHub Trending: apache /
-
-      airflow（GitHub Trending）</li>
-        <li>GitHub Trending: vllm-project /
-
-      vllm-ascend（GitHub Trending）</li>
-        </ul>
-        <h3>🌍 海外参考</h3><ul>
-        <li>OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work（TechCrunch）</li>
-        <li>Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’（TechCrunch）</li>
-        <li>Want to buy your kid an AI toy this Christmas? Not in New York（TechCrunch）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛（量子位）</li>
-        <li>DeepSeek APP突然更新账单，网友：要收费了？（量子位）</li>
-        <li>具身公司抱团回应：通用大模型跨维打击？没那么简单（量子位）</li>
-        <li>人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
