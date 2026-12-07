@@ -5,10 +5,58 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 20:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+      <title>🌙 晚间版 — 2026-12-07（从looped到回环：脸谱心智发布回环模 + 从 1.8 亿台设备验证的开源底座，看新 + Vibe-coding startup ）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-07-evening.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-07-evening.html</guid>
+      <pubDate>Mon, 07 Dec 2026 20:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>从looped到回环：脸谱心智发布回环模型基准LoopBench（量子位）</li>
+        <li>国产算力换挡提速：DeepSeek 开源生产级华为昇腾推理代码，实现全球第一梯队低延迟和经济性（IT之家）</li>
+        <li>奥格斯堡大学伊丽莎白·安德烈：欧洲模型到了日本，为何会「水土不服」？| ACM MM 2026（雷锋网）</li>
+        <li>具身数采的风向变了：模型公司正在成为主角（雷锋网）</li>
+        <li>中国模型的大规模 RL 终于跑通了（雷锋网）</li>
+        </ul>
+        <h3>💼 应用落地</h3><ul>
+        <li>第九届全球人工智能与机器人大会（雷锋网）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>All Portkey.ai Free Dev Plans were just deactivated without warning（Hacker News）</li>
+        <li>Show HN: Fylo.Host – Static Site Hosting with AI SEO and Speed Optimization（Hacker News）</li>
+        <li>Sex, AI and The Apocalypse（Hacker News）</li>
+        <li>What AI math is like: a look into the sub-n-log-n multiplication algorithm（Hacker News）</li>
+        <li>GitHub Trending: jundot /
+
+      omlx（GitHub Trending）</li>
+        <li>GitHub Trending: unslothai /
+
+      unsloth（GitHub Trending）</li>
+        <li>GitHub Trending: ashishpatel26 /
+
+      500-AI-Agents-Projects（GitHub Trending）</li>
+        <li>GitHub Trending: nickrunning /
+
+      wechat-selkies（GitHub Trending）</li>
+        </ul>
+        <h3>🌍 海外参考</h3><ul>
+        <li>Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation（TechCrunch）</li>
+        <li>Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’（TechCrunch）</li>
+        <li>OpenAI&#8217;s annualized revenue reportedly hovers at $50B（TechCrunch）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地（量子位）</li>
+        <li>MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness（量子位）</li>
+        <li>屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了（量子位）</li>
+        <li>DeepSeek爆改成循环Transformer！4张GPU就能循环8轮（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>🌙 晚间版 — 2026-12-06（因收到合规通知，“B 站空降助手”开源浏 + MSRA全新开源Agent框架，一个ba + OpenAI and Anthropic）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-12-06-evening.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-06-evening.html</guid>
@@ -373,44 +421,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>🌙 晚间版 — 2026-11-29（谷歌Tibo亲授Gemini 4 Neo + 刚刚，8192张昇腾训出285B大模型！ + Anthropic denies tha）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-11-29-evening.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-11-29-evening.html</guid>
-      <pubDate>Sun, 29 Nov 2026 20:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则（量子位）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>Airgap MCP on Mcprush（Hacker News）</li>
-        <li>Finish engineering – the half AI doesn't make cheap（Hacker News）</li>
-        <li>Show HN: Appstore for your AI (that also checks for malware)（Hacker News）</li>
-        <li>DeepMind chief says recent leap in AI capabilities is from self-improvement（Hacker News）</li>
-        <li>Evolving Profile – Local-First AI Memory OS for Claude Code and Codex（Hacker News）</li>
-        <li>GitHub Trending: wshobson /
 
-      agents（GitHub Trending）</li>
-        <li>GitHub Trending: apache /
-
-      airflow（GitHub Trending）</li>
-        <li>GitHub Trending: vllm-project /
-
-      vllm-ascend（GitHub Trending）</li>
-        </ul>
-        <h3>🌍 海外参考</h3><ul>
-        <li>Anthropic denies that Claude is ‘trained to sabotage work’（TechCrunch）</li>
-        <li>OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’（TechCrunch）</li>
-        <li>Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security（TechCrunch）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开（量子位）</li>
-        <li>审稿人匿名的时代结束了！Claude一句话就能找出谁是谁（量子位）</li>
-        <li>刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错（量子位）</li>
-        <li>机器人也有“三折叠”了！明年量产进家庭（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
