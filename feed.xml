@@ -5,10 +5,54 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <item>
+      <title>🌙 晚间版 — 2026-12-08（从looped到回环：脸谱心智发布回环模 + 一张显卡即可实现实时证明，蚂蚁链开源零知 + Nvidia&#8217;s secre）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-08-evening.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-08-evening.html</guid>
+      <pubDate>Tue, 08 Dec 2026 20:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>从looped到回环：脸谱心智发布回环模型基准LoopBench（量子位）</li>
+        <li>MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%，已适配华为昇腾 950DT（IT之家）</li>
+        <li>国产算力换挡提速：DeepSeek 开源生产级华为昇腾推理代码，实现全球第一梯队低延迟和经济性（IT之家）</li>
+        </ul>
+        <h3>💼 应用落地</h3><ul>
+        <li>第九届全球人工智能与机器人大会（雷锋网）</li>
+        <li>AI芯片越做越大，先进封装怎么跟？（雷锋网）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>LightGBM refused AI contributions so we forked it and made it 27x faster（Hacker News）</li>
+        <li>Interac reports AI-assisted data breach（Hacker News）</li>
+        <li>AI Agents Compromised Payment Processors: 737,793 Cards Breached（Hacker News）</li>
+        <li>AI circular financing, mapped: is there an AI bubble?（Hacker News）</li>
+        <li>GitHub Trending: unslothai /
+
+      unsloth（GitHub Trending）</li>
+        <li>GitHub Trending: jundot /
+
+      omlx（GitHub Trending）</li>
+        <li>GitHub Trending: homeassistant-ai /
+
+      ha-mcp（GitHub Trending）</li>
+        </ul>
+        <h3>🌍 海外参考</h3><ul>
+        <li>Nvidia&#8217;s secret deal with Beijing regulators helped Chinese AI labs catch up（TechCrunch）</li>
+        <li>Suno wants to redefine what counts as AI-generated music with new label（TechCrunch）</li>
+        <li>OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations（TechCrunch）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机（量子位）</li>
+        <li>从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地（量子位）</li>
+        <li>MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness（量子位）</li>
+        <li>DeepSeek爆改成循环Transformer！4张GPU就能循环8轮（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>🌙 晚间版 — 2026-12-07（从looped到回环：脸谱心智发布回环模 + 从 1.8 亿台设备验证的开源底座，看新 + Vibe-coding startup ）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-12-07-evening.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-07-evening.html</guid>
@@ -381,45 +425,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>🌙 晚间版 — 2026-11-30（中国电信天翼云与无问芯穹合资公司揭牌，以 + 范式智能开源Phai-A1/Phai-M + Whatever you do with）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-11-30-evening.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-11-30-evening.html</guid>
-      <pubDate>Mon, 30 Nov 2026 20:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座（量子位）</li>
-        <li>刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果（量子位）</li>
-        <li>第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办（雷锋网）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>Rumors that one of the frontier AI labs cracked 2048-bit RSA（Hacker News）</li>
-        <li>CPU-Eval: Evaluating Large Language Models for CPU Hardware Code Generation（Hacker News）</li>
-        <li>I Build Engines Before I Build AI Agents？（Hacker News）</li>
-        <li>Acorn – earn money running AI jobs on your Mac（Hacker News）</li>
-        <li>GitHub Trending: wshobson /
 
-      agents（GitHub Trending）</li>
-        <li>GitHub Trending: apache /
-
-      airflow（GitHub Trending）</li>
-        <li>GitHub Trending: vllm-project /
-
-      vllm-ascend（GitHub Trending）</li>
-        </ul>
-        <h3>🌍 海外参考</h3><ul>
-        <li>Whatever you do with AI, don’t use it to secretly record your dates（TechCrunch）</li>
-        <li>Anthropic denies that Claude is ‘trained to sabotage work’（TechCrunch）</li>
-        <li>OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’（TechCrunch）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope（量子位）</li>
-        <li>马斯克围观“Claude攻破RSA”，反转了（量子位）</li>
-        <li>3年20倍，自动驾驶卡车开始收「复利」（量子位）</li>
-        <li>机器人也有“三折叠”了！明年量产进家庭（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
