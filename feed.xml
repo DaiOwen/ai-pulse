@@ -5,10 +5,51 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <item>
+      <title>🌙 晚间版 — 2026-12-09（OmAI正式发布面向物理AI的VLX-D + 浙大校友三年2夺NeurIPS最佳论文！ + 当算力狂奔，谁来调度数据中心的&#822 + Microsoft calls for ）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-09-evening.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-09-evening.html</guid>
+      <pubDate>Wed, 09 Dec 2026 20:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座（量子位）</li>
+        <li>昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio（量子位）</li>
+        <li>芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件（量子位）</li>
+        <li>用户与 Claude 聊天时威胁 Anthropic，被 Anthropic 举报到警方（Solidot）</li>
+        </ul>
+        <h3>🛠️ 工具 & 部署</h3><ul>
+        <li>当算力狂奔，谁来调度数据中心的&#8221;算电热冷&#8221;？（量子位）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>Brave Search now gives better control over the AI experience（Hacker News）</li>
+        <li>Show HN: Atlara – an OpenAI-compatible API that runs on your own machines first（Hacker News）</li>
+        <li>Show HN: Obvious in Retrospect AI Skill（Hacker News）</li>
+        <li>AI companies are trying to avoid scrutiny by banning benchmark tests（Hacker News）</li>
+        <li>GitHub Trending: unslothai /
+
+      unsloth（GitHub Trending）</li>
+        <li>GitHub Trending: vllm-project /
+
+      vllm（GitHub Trending）</li>
+        </ul>
+        <h3>🌍 海外参考</h3><ul>
+        <li>Microsoft calls for AI laws, warning that agents are slipping out of human control（TechCrunch）</li>
+        <li>Concept raises $18M to teach AI agents how to be good coworkers（TechCrunch）</li>
+        <li>Anthropic bans use of Claude to research vulnerabilities in widely used encryption（TechCrunch）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕（量子位）</li>
+        <li>信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内（量子位）</li>
+        <li>中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”（量子位）</li>
+        <li>GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>🌙 晚间版 — 2026-12-08（从looped到回环：脸谱心智发布回环模 + 一张显卡即可实现实时证明，蚂蚁链开源零知 + Nvidia&#8217;s secre）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-12-08-evening.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-08-evening.html</guid>
@@ -379,51 +420,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>🌙 晚间版 — 2026-12-01（百川智能携手国家超算济南中心助力山东医疗 + 范式智能开源Phai-A1/Phai-M + OpenAI echoes Anthro）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-01-evening.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-01-evening.html</guid>
-      <pubDate>Tue, 01 Dec 2026 20:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>百川智能携手国家超算济南中心助力山东医疗健康数智化升级（量子位）</li>
-        <li>中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座（量子位）</li>
-        <li>刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果（量子位）</li>
-        <li>中国发布伦理指引规范智能机器人研发；中国对部分腿式机器人相关物项实施出口管制；大摩最新发声：新一轮上涨行情开启，应提高周期股以及高风险股票配置比例（钛媒体）</li>
-        <li>我国发布伦理指引规范智能机器人研发（IT之家）</li>
-        </ul>
-        <h3>💼 应用落地</h3><ul>
-        <li>「机器人黑手党」要来了，这群从 DeepMind 出走的人，正在搅动硅谷（雷锋网）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>RAM prices could be cut in half in 2028 and even hit "pre-AI pricing"（Hacker News）</li>
-        <li>It's Getting Hard to Ignore AI [video]（Hacker News）</li>
-        <li>Kradle evaluates frontier AI in multi‑agent, dynamic, Minecraft worlds（Hacker News）</li>
-        <li>Privacy first trustworthy AI is here（Hacker News）</li>
-        <li>Stop Reading AI-Generated Code. Start Verifying It（Hacker News）</li>
-        <li>GitHub Trending: wshobson /
 
-      agents（GitHub Trending）</li>
-        <li>GitHub Trending: apache /
-
-      airflow（GitHub Trending）</li>
-        <li>GitHub Trending: vllm-project /
-
-      vllm-ascend（GitHub Trending）</li>
-        </ul>
-        <h3>🌍 海外参考</h3><ul>
-        <li>OpenAI echoes Anthropic&#8217;s call to pace AI, minus the details（TechCrunch）</li>
-        <li>OpenAI&#8217;s latest model cracked a  historical mystery. That&#8217;s a warning for the future.（TechCrunch）</li>
-        <li>New AI-driven chemistry discovery points the way to ‘alien science’（TechCrunch）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope（量子位）</li>
-        <li>马斯克围观“Claude攻破RSA”，反转了（量子位）</li>
-        <li>赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前&#8230;（量子位）</li>
-        <li>70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
