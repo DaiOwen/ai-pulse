@@ -5,10 +5,55 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+      <title>🌙 晚间版 — 2026-12-10（OmAI正式发布面向物理AI的VLX-D + 浙大校友三年2夺NeurIPS最佳论文！ + 当算力狂奔，谁来调度数据中心的&#822 + Nothing plans to be ）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-10-evening.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-10-evening.html</guid>
+      <pubDate>Thu, 10 Dec 2026 20:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座（量子位）</li>
+        <li>昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio（量子位）</li>
+        <li>芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件（量子位）</li>
+        <li>银河通用发布世界动作模型等最新技术成果 揭晓新一代全尺寸人形机器人（钛媒体）</li>
+        <li>从世界动作模型与真机强化学习算法的发布，到服务机器人与全尺寸人形机器人的产品迭代，再到覆盖文商旅与工业场景的运营数据披露（钛媒体）</li>
+        </ul>
+        <h3>🛠️ 工具 & 部署</h3><ul>
+        <li>当算力狂奔，谁来调度数据中心的&#8221;算电热冷&#8221;？（量子位）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>Show HN: A 2.4M lipsync model that runs in the browser（Hacker News）</li>
+        <li>The THSC Build on Aarch64: Building a Private AI Cluster（Hacker News）</li>
+        <li>Show HN: 2,880 live-verified free public APIs and $0-token AI endpoints（Hacker News）</li>
+        <li>Growing Brain Prize: grow the smallest AI brain from a 100 KB seed（Hacker News）</li>
+        <li>GitHub Trending: unslothai /
+
+      unsloth（GitHub Trending）</li>
+        <li>GitHub Trending: sickn33 /
+
+      agentic-awesome-skills（GitHub Trending）</li>
+        <li>GitHub Trending: vllm-project /
+
+      vllm（GitHub Trending）</li>
+        </ul>
+        <h3>🌍 海外参考</h3><ul>
+        <li>Nothing plans to be more than a challenger in AI wearables, says Carl Pei（TechCrunch）</li>
+        <li>AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z（TechCrunch）</li>
+        <li>World Mechanics launches with $30 million to peer inside the AI that powers robots（TechCrunch）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕（量子位）</li>
+        <li>信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内（量子位）</li>
+        <li>中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”（量子位）</li>
+        <li>GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>🌙 晚间版 — 2026-12-09（OmAI正式发布面向物理AI的VLX-D + 浙大校友三年2夺NeurIPS最佳论文！ + 当算力狂奔，谁来调度数据中心的&#822 + Microsoft calls for ）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-12-09-evening.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-09-evening.html</guid>
@@ -379,46 +424,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>🌙 晚间版 — 2026-12-02（OmAI联汇再获资本青睐完成新一轮融资， + 让物理AI走进车间，亿脑万象工业大模型在 + You can now use Clau）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-02-evening.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-02-evening.html</guid>
-      <pubDate>Wed, 02 Dec 2026 20:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型（量子位）</li>
-        <li>万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”（量子位）</li>
-        <li>亚马逊发布其首个开放权重模型 Ergo（Solidot）</li>
-        <li>手机、PC、汽车之后，开源鸿蒙迎来两轮电动的新考题（钛媒体）</li>
-        <li>国产算力换挡提速：DeepSeek 开源生产级华为昇腾推理代码，实现全球第一梯队低延迟和经济性（IT之家）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>A finance team should set and optimize an AI budget（Hacker News）</li>
-        <li>AI x BIO is not _just_ a data problem（Hacker News）</li>
-        <li>Frontier LLMs are native text-to-speech models（Hacker News）</li>
-        <li>GitHub Trending: wshobson /
 
-      agents（GitHub Trending）</li>
-        <li>GitHub Trending: apache /
-
-      airflow（GitHub Trending）</li>
-        <li>GitHub Trending: vllm-project /
-
-      vllm-ascend（GitHub Trending）</li>
-        </ul>
-        <h3>🌍 海外参考</h3><ul>
-        <li>You can now use Claude by talking to your Apple Watch（TechCrunch）</li>
-        <li>There&#8217;s a lot of open-source robotics data all of a sudden（TechCrunch）</li>
-        <li>Meta&#8217;s Muse Charm is officially on sale（TechCrunch）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>让物理AI走进车间，亿脑万象工业大模型在联合国全球首发（量子位）</li>
-        <li>物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0（量子位）</li>
-        <li>自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry（量子位）</li>
-        <li>密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
