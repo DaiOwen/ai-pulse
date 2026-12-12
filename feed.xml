@@ -5,10 +5,57 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <item>
+      <title>🌙 晚间版 — 2026-12-12（谷歌新版AlphaFold模型发布，但和 + 刚刚，Claude Duet全量上线！O + 超聚变亮相GITEX Global 20 + Zoox co-founder&#821）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-12-evening.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-12-evening.html</guid>
+      <pubDate>Sat, 12 Dec 2026 20:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的（量子位）</li>
+        <li>全季大观落地一周年；PANE获红杉中国与真格基金投资；坦博尔冲刺港股IPO；雅戈尔集团举办2027品牌发布会｜消研所周报（钛媒体）</li>
+        <li>小米 2026 年度收官之作：Xiaomi 18 发布，搭载骁龙 8E6 芯片 + 徕卡“双 2 亿”影像，5499 元起（IT之家）</li>
+        </ul>
+        <h3>🛠️ 工具 & 部署</h3><ul>
+        <li>超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场（量子位）</li>
+        <li>独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿（雷锋网）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>AI's "soft nationalization" hits clearance snag（Hacker News）</li>
+        <li>Congress goves Trump power over copyright office, stoking AI fears（Hacker News）</li>
+        <li>No, AI Doesn't Democratize Art [video]（Hacker News）</li>
+        <li>Show HN: Aiocalendar – Free printable calendars with holidays (PDF, Word, Excel)（Hacker News）</li>
+        <li>GitHub Trending: hindsightai /
+
+      hindsight（GitHub Trending）</li>
+        <li>GitHub Trending: MervinPraison /
+
+      PraisonAI（GitHub Trending）</li>
+        <li>GitHub Trending: vllm-project /
+
+      vllm-omni（GitHub Trending）</li>
+        <li>GitHub Trending: langchain-ai /
+
+      langgraph（GitHub Trending）</li>
+        </ul>
+        <h3>🌍 海外参考</h3><ul>
+        <li>Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot（TechCrunch）</li>
+        <li>SpaceX is building a 64-foot wall around its data center. Will it stop complaints?（TechCrunch）</li>
+        <li>SpaceX-inspired heat pump startup raises $320M to cool data centers（TechCrunch）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code（量子位）</li>
+        <li>无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地（量子位）</li>
+        <li>听懂，正在成为端侧智能的“第一瓶颈”（量子位）</li>
+        <li>网易有道CEO周枫：2026 年终观察——生产力 AI 的起点（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>🌙 晚间版 — 2026-12-11（OmAI联汇正式发布VLX-X1 智算模 + 四大榜单登顶！国产触觉灵巧操作模型全栈开 + 超聚变亮相GITEX Global 20 + Google engineer resi）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-12-11-evening.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-11-evening.html</guid>
@@ -391,40 +438,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>🌅 早间版 — 2026-12-04（OmAI联汇再获资本青睐完成新一轮融资， + 上海创智学院：一群学生，从零训出千亿级开 + The most important i）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-04-morning.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-04-morning.html</guid>
-      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型（量子位）</li>
-        <li>即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧&#8230;（量子位）</li>
-        <li>PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验（雷锋网）</li>
-        <li>国产算力换挡提速：DeepSeek 开源生产级华为昇腾推理代码，实现全球第一梯队低延迟和经济性（IT之家）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>What Bill Gates Expects from AI（Hacker News）</li>
-        <li>Mixpanel: AI agent now run more queries than humans do（Hacker News）</li>
-        <li>Assay: A monthly overlay journal for AIxScience（Hacker News）</li>
-        <li>GitHub Trending: wshobson /
 
-      agents（GitHub Trending）</li>
-        <li>GitHub Trending: apache /
-
-      airflow（GitHub Trending）</li>
-        </ul>
-        <h3>🌍 海外参考</h3><ul>
-        <li>The most important indicator in AI hasn&#8217;t turned red yet（TechCrunch）</li>
-        <li>Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling（TechCrunch）</li>
-        <li>Huang explains why Nvidia banned Megaspeed in June 2025（TechCrunch）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>上海创智学院：一群学生，从零训出千亿级开源基模（量子位）</li>
-        <li>物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
