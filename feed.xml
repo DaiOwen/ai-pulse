@@ -5,10 +5,43 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <item>
+      <title>☀️ 午间版 — 2026-12-13（谷歌新版AlphaFold模型发布，但和 + GPT-6.3 Astra发布！打通原生 + 超聚变亮相GITEX Global 20 + Google may have paus）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-13-noon.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-13-noon.html</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的（量子位）</li>
+        <li>刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜（量子位）</li>
+        <li>MiniMax还有高手！内部模型MIM，今起向科研机构分级开放（量子位）</li>
+        </ul>
+        <h3>🛠️ 工具 & 部署</h3><ul>
+        <li>超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场（量子位）</li>
+        <li>独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿（雷锋网）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>Meta to Ban Third-Party AI Agents via WhatsApp（Hacker News）</li>
+        <li>Show HN: Uptime monitoring for AI features, not just status codes（Hacker News）</li>
+        <li>AI Is Killing Capitalism. No（Hacker News）</li>
+        <li>GitHub Trending: NousResearch /
+
+      hermes-agent（GitHub Trending）</li>
+        <li>GitHub Trending: hindsightai /
+
+      hindsight（GitHub Trending）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2（量子位）</li>
+        <li>刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>🌙 晚间版 — 2026-12-12（谷歌新版AlphaFold模型发布，但和 + 刚刚，Claude Duet全量上线！O + 超聚变亮相GITEX Global 20 + Zoox co-founder&#821）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-12-12-evening.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-12-evening.html</guid>
@@ -409,34 +442,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>☀️ 午间版 — 2026-12-04（认知成本降低74%，长程任务成功率达95 + 上海创智学院：一群学生，从零训出千亿级开 + The most important i）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-04-noon.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-04-noon.html</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布（量子位）</li>
-        <li>即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧&#8230;（量子位）</li>
-        <li>巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完；DeepSeek发布AI风险管理政策；特斯拉叫停车载AI芯片项目（雷锋网）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"（Hacker News）</li>
-        <li>Designs by Gestalt, the AI model that beat professional designers（Hacker News）</li>
-        <li>Afterimage – Local-only Rewind replacement for Mac, no cloud, no AI（Hacker News）</li>
-        <li>GitHub Trending: wshobson /
 
-      agents（GitHub Trending）</li>
-        <li>GitHub Trending: apache /
-
-      airflow（GitHub Trending）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>上海创智学院：一群学生，从零训出千亿级开源基模（量子位）</li>
-        <li>Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
