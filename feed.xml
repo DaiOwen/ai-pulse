@@ -5,10 +5,58 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+      <title>🌙 晚间版 — 2026-12-14（2026年度AI十大趋势发布｜量子位智库 + GPT-6.3 Astra发布！打通原生 + 独家丨AI 服装平台 CREABRA 启 + Claude users’ bigges）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-14-evening.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-14-evening.html</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>2026年度AI十大趋势发布｜量子位智库（量子位）</li>
+        <li>谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的（量子位）</li>
+        <li>OpenAI 发布扩展黎曼猜想证明（Solidot）</li>
+        <li>小米 2026 年度收官之作：Xiaomi 18 发布，搭载骁龙 8E6 芯片 + 徕卡“双 2 亿”影像，5499 元起（IT之家）</li>
+        </ul>
+        <h3>🛠️ 工具 & 部署</h3><ul>
+        <li>独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿（雷锋网）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>Openbrowser-AI solved all 48 levels of I'm Not a Robot Game UNDER 1 MINUTE（Hacker News）</li>
+        <li>Show HN: Agentscm.ai – less agent rework and runner minutes for CI/CD（Hacker News）</li>
+        <li>Pure-Rust 3D modeling engine for AI agents（Hacker News）</li>
+        <li>AI Is Just Digital Plastic（Hacker News）</li>
+        <li>What Ails Flipkart?（Hacker News）</li>
+        <li>GitHub Trending: MervinPraison /
+
+      PraisonAI（GitHub Trending）</li>
+        <li>GitHub Trending: hindsightai /
+
+      hindsight（GitHub Trending）</li>
+        <li>GitHub Trending: kaifcodec /
+
+      user-scanner（GitHub Trending）</li>
+        <li>GitHub Trending: VectifyAI /
+
+      PageIndex（GitHub Trending）</li>
+        </ul>
+        <h3>🌍 海外参考</h3><ul>
+        <li>Claude users’ biggest request is AI safety（TechCrunch）</li>
+        <li>There&#8217;s more to the AI viking slop that&#8217;s circulating the internet（TechCrunch）</li>
+        <li>Researchers found that video games like Tetris can hinder AI cyberattacks（TechCrunch）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2（量子位）</li>
+        <li>OpenAI好大的瓜，奥特曼又要失位CEO了…（量子位）</li>
+        <li>百度集团副总裁王颖：从个人到组织，迈向超级智能｜MEET2027（量子位）</li>
+        <li>经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>🌙 晚间版 — 2026-12-13（谷歌新版AlphaFold模型发布，但和 + GPT-6.3 Astra发布！打通原生 + 独家丨AI 服装平台 CREABRA 启 + Google may have paus）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-12-13-evening.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-13-evening.html</guid>
@@ -396,49 +444,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>🌙 晚间版 — 2026-12-05（国产算力换挡提速：DeepSeek 开源 + 屋漏偏逢暴雨！英伟达CUDA在GitHu + OpenAI&#8217;s annua）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-05-evening.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-05-evening.html</guid>
-      <pubDate>Sat, 05 Dec 2026 20:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>国产算力换挡提速：DeepSeek 开源生产级华为昇腾推理代码，实现全球第一梯队低延迟和经济性（IT之家）</li>
-        <li>让大模型真正参与科研，阶跃推出 StepThesis 科研助力计划（雷锋网）</li>
-        </ul>
-        <h3>💼 应用落地</h3><ul>
-        <li>第九届全球人工智能与机器人大会（雷锋网）</li>
-        <li>首批嘉宾公布：GAIR 全球人工智能与机器人大会（雷锋网）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>Major Gas Retailers Facing Class Action over AI-Based Price-Fixing Scheme（Hacker News）</li>
-        <li>Qwen 4 Is Looped, 18.3 pts on LiveCodeBench, 6.7 pts on AIME, Zero Regressions（Hacker News）</li>
-        <li>Deterministic ~0.04ms pre-execution payout firewall for AI agents (MIT)（Hacker News）</li>
-        <li>Will AI Kill SaaS Like Streaming Disrupted Vinyl Records?（Hacker News）</li>
-        <li>Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents（Hacker News）</li>
-        <li>GitHub Trending: ethanplusai /
 
-      sellbird（GitHub Trending）</li>
-        <li>GitHub Trending: vllm-project /
-
-      vllm（GitHub Trending）</li>
-        <li>GitHub Trending: airbytehq /
-
-      airbyte（GitHub Trending）</li>
-        </ul>
-        <h3>🌍 海外参考</h3><ul>
-        <li>OpenAI&#8217;s annualized revenue reportedly hovers at $50B（TechCrunch）</li>
-        <li>OpenAI is restricting its independent evaluators, Apollo Research exec says（TechCrunch）</li>
-        <li>The biggest obstacle to runaway AI is paying for compute（TechCrunch）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了（量子位）</li>
-        <li>撕碎算力封锁！深度实测MiniMax M4：3T开源旗舰硬刚硅谷（量子位）</li>
-        <li>开源中国D轮融资完成 穿越周期筑牢开发者底座（量子位）</li>
-        <li>Claude之父：黄仁勋是个贪婪的人（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
