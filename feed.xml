@@ -5,10 +5,40 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <item>
+      <title>☀️ 午间版 — 2026-12-19（刚刚，谷歌发布新一代Gemini：为并行 + DeepSeek开源昇腾推理代码之后，轮 + a16z star Martin Cas）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-19-noon.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-19-noon.html</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>刚刚，谷歌发布新一代Gemini：为并行开发而生（量子位）</li>
+        <li>刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创（量子位）</li>
+        <li>推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API（量子位）</li>
+        </ul>
+        <h3>💼 应用落地</h3><ul>
+        <li>第九届全球人工智能与机器人大会（雷锋网）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>A naturalistic study of AI goal drift across real-world goals（Hacker News）</li>
+        <li>Meta's AI ambitions circle back to advertising（Hacker News）</li>
+        <li>Gamedev.js Weekly versus AI（Hacker News）</li>
+        <li>Democrats' AI Plans（Hacker News）</li>
+        <li>GitHub Trending: commaai /
+
+      openpilot（GitHub Trending）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片（量子位）</li>
+        <li>两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>🌙 晚间版 — 2026-12-18（OmAI联汇正式发布 OttoPlex  + DeepSeek开源昇腾推理代码之后，轮 + Mistral takes aim at）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-12-18-evening.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-18-evening.html</guid>
@@ -386,48 +416,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>🌙 晚间版 — 2026-12-11（OmAI联汇正式发布VLX-X1 智算模 + 四大榜单登顶！国产触觉灵巧操作模型全栈开 + 超聚变亮相GITEX Global 20 + Google engineer resi）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-11-evening.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-11-evening.html</guid>
-      <pubDate>Fri, 11 Dec 2026 20:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！（量子位）</li>
-        <li>美国拟切断中国企业获取美国境内AI算力的渠道；DeepSeek拟春节前提交IPO申请，估值或达1.67万亿元；百度集团将分红1.5亿美元丨雷峰早报（雷锋网）</li>
-        <li>小米 2026 年度收官之作：Xiaomi 18 发布，搭载骁龙 8E6 芯片 + 徕卡“双 2 亿”影像，5499 元起（IT之家）</li>
-        <li>小米全智能旗舰手表 Xiaomi Watch 6 发布：钛金属表体、常规续航 7 天，定价 2499 元起（IT之家）</li>
-        <li>在安卓手机 App 里运行苹果 iOS 27 系统：不用刷机、最高 120 帧，开源项目 iDroid 狂揽近 4k Star（IT之家）</li>
-        </ul>
-        <h3>🛠️ 工具 & 部署</h3><ul>
-        <li>超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场（量子位）</li>
-        <li>独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿（雷锋网）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>Ask HN: Should companies pay for their developers' AI token costs?（Hacker News）</li>
-        <li>Is Your Son an Open Source AI Hacker?（Hacker News）</li>
-        <li>Are we ever gonna have open source AI?（Hacker News）</li>
-        <li>Understanding AIs Morality（Hacker News）</li>
-        <li>GitHub Trending: NousResearch /
 
-      hermes-agent（GitHub Trending）</li>
-        <li>GitHub Trending: hindsightai /
-
-      hindsight（GitHub Trending）</li>
-        </ul>
-        <h3>🌍 海外参考</h3><ul>
-        <li>Google engineer resigns over ‘reckless pace of AI development’（TechCrunch）</li>
-        <li>Gemini in Chrome can now automatically apply saved AI skills（TechCrunch）</li>
-        <li>Instinct brings its AI agent to Google Messages with RCS support（TechCrunch）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2（量子位）</li>
-        <li>刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code（量子位）</li>
-        <li>考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一（量子位）</li>
-        <li>刚刚，OpenAI被曝解散了数学团队（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
