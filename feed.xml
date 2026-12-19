@@ -5,10 +5,52 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+      <title>🌙 晚间版 — 2026-12-19（刚刚，谷歌发布新一代Gemini：为并行 + DeepSeek开源昇腾推理代码之后，轮 + a16z star Martin Cas）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-19-evening.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-19-evening.html</guid>
+      <pubDate>Sat, 19 Dec 2026 20:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>刚刚，谷歌发布新一代Gemini：为并行开发而生（量子位）</li>
+        <li>刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创（量子位）</li>
+        <li>推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API（量子位）</li>
+        <li>机器人将有数字身份，《机器人产品标识码》国标正式发布（钛媒体）</li>
+        <li>【数智周报】  中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；（钛媒体）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>Elad GIL: AI 10x in 2027（Hacker News）</li>
+        <li>Loyal Pack of Pups, our 35B MoE ternary model based on Qwen 4 35B-A3B（Hacker News）</li>
+        <li>Anthropic expands Claude safeguards on AI research（Hacker News）</li>
+        <li>Show HN: Control AI agents on your Mac with iPhone（Hacker News）</li>
+        <li>GitHub Trending: commaai /
+
+      openpilot（GitHub Trending）</li>
+        <li>GitHub Trending: 0x4m4 /
+
+      hexstrike-ai（GitHub Trending）</li>
+        <li>GitHub Trending: digitalsamba /
+
+      agent-video-toolkit（GitHub Trending）</li>
+        </ul>
+        <h3>🌍 海外参考</h3><ul>
+        <li>a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse（TechCrunch）</li>
+        <li>EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension（TechCrunch）</li>
+        <li>Anthropic wants to pace AI development. Wall Street is betting on acceleration.（TechCrunch）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片（量子位）</li>
+        <li>两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞（量子位）</li>
+        <li>A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元（量子位）</li>
+        <li>AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>☀️ 午间版 — 2026-12-19（刚刚，谷歌发布新一代Gemini：为并行 + DeepSeek开源昇腾推理代码之后，轮 + a16z star Martin Cas）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-12-19-noon.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-19-noon.html</guid>
@@ -369,52 +411,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>🌙 晚间版 — 2026-12-12（谷歌新版AlphaFold模型发布，但和 + 刚刚，Claude Duet全量上线！O + 超聚变亮相GITEX Global 20 + Zoox co-founder&#821）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-12-evening.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-12-evening.html</guid>
-      <pubDate>Sat, 12 Dec 2026 20:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的（量子位）</li>
-        <li>全季大观落地一周年；PANE获红杉中国与真格基金投资；坦博尔冲刺港股IPO；雅戈尔集团举办2027品牌发布会｜消研所周报（钛媒体）</li>
-        <li>小米 2026 年度收官之作：Xiaomi 18 发布，搭载骁龙 8E6 芯片 + 徕卡“双 2 亿”影像，5499 元起（IT之家）</li>
-        </ul>
-        <h3>🛠️ 工具 & 部署</h3><ul>
-        <li>超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场（量子位）</li>
-        <li>独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿（雷锋网）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>AI's "soft nationalization" hits clearance snag（Hacker News）</li>
-        <li>Congress goves Trump power over copyright office, stoking AI fears（Hacker News）</li>
-        <li>No, AI Doesn't Democratize Art [video]（Hacker News）</li>
-        <li>Show HN: Aiocalendar – Free printable calendars with holidays (PDF, Word, Excel)（Hacker News）</li>
-        <li>GitHub Trending: hindsightai /
 
-      hindsight（GitHub Trending）</li>
-        <li>GitHub Trending: MervinPraison /
-
-      PraisonAI（GitHub Trending）</li>
-        <li>GitHub Trending: vllm-project /
-
-      vllm-omni（GitHub Trending）</li>
-        <li>GitHub Trending: langchain-ai /
-
-      langgraph（GitHub Trending）</li>
-        </ul>
-        <h3>🌍 海外参考</h3><ul>
-        <li>Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot（TechCrunch）</li>
-        <li>SpaceX is building a 64-foot wall around its data center. Will it stop complaints?（TechCrunch）</li>
-        <li>SpaceX-inspired heat pump startup raises $320M to cool data centers（TechCrunch）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code（量子位）</li>
-        <li>无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地（量子位）</li>
-        <li>听懂，正在成为端侧智能的“第一瓶颈”（量子位）</li>
-        <li>网易有道CEO周枫：2026 年终观察——生产力 AI 的起点（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
