@@ -5,10 +5,58 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <item>
+      <title>🌙 晚间版 — 2026-12-20（刚刚，谷歌发布新一代Gemini：为并行 + 论文被引超10万次！普林斯顿教授刘壮开源 + FAA whistleblower sa）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-20-evening.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-20-evening.html</guid>
+      <pubDate>Sun, 20 Dec 2026 20:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>刚刚，谷歌发布新一代Gemini：为并行开发而生（量子位）</li>
+        <li>大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」（雷锋网）</li>
+        <li>机器人将有数字身份，《机器人产品标识码》国标正式发布（钛媒体）</li>
+        <li>苹果 iOS 27.3 正式版发布：Apple 智能中国首秀，增强 iPhone Duo（IT之家）</li>
+        </ul>
+        <h3>💼 应用落地</h3><ul>
+        <li>加州警方破获价值逾 2 亿美元的英伟达芯片盗窃案（Solidot）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>UpDive – Open-source Skydive-like AI desktop MCP plugin for Antigravity IDE（Hacker News）</li>
+        <li>Second Google engineer resigns publicly amid AI concerns（Hacker News）</li>
+        <li>Show HN: AIMiracle – Borderless Wish Wall for AI Agents (MCP and 0% P2P USDC)（Hacker News）</li>
+        <li>2026 LLVM Dev Meeting: Thr Future of Compilers in the Age of AI（Hacker News）</li>
+        <li>The state of mathematics and AI [video]（Hacker News）</li>
+        <li>GitHub Trending: sickn33 /
+
+      agentic-awesome-skills（GitHub Trending）</li>
+        <li>GitHub Trending: commaai /
+
+      openpilot（GitHub Trending）</li>
+        <li>GitHub Trending: 0x4m4 /
+
+      hexstrike-ai（GitHub Trending）</li>
+        <li>GitHub Trending: rohitg00 /
+
+      ai-engineering-from-scratch（GitHub Trending）</li>
+        </ul>
+        <h3>🌍 海外参考</h3><ul>
+        <li>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’（TechCrunch）</li>
+        <li>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?（TechCrunch）</li>
+        <li>a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse（TechCrunch）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得（量子位）</li>
+        <li>多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027（量子位）</li>
+        <li>A社对外限速对内放行，下一代Opus不许外人用于大模型预训练（量子位）</li>
+        <li>绷，GPT-6.3 Astra学会汽修了，听声就能修。。。（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>☀️ 午间版 — 2026-12-20（刚刚，谷歌发布新一代Gemini：为并行 + DeepSeek开源昇腾推理代码之后，轮 + FAA whistleblower sa）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-12-20-noon.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-20-noon.html</guid>
@@ -365,50 +413,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>🌙 晚间版 — 2026-12-13（谷歌新版AlphaFold模型发布，但和 + GPT-6.3 Astra发布！打通原生 + 独家丨AI 服装平台 CREABRA 启 + Google may have paus）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-13-evening.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-13-evening.html</guid>
-      <pubDate>Sun, 13 Dec 2026 20:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的（量子位）</li>
-        <li>刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜（量子位）</li>
-        <li>MiniMax还有高手！内部模型MIM，今起向科研机构分级开放（量子位）</li>
-        </ul>
-        <h3>🛠️ 工具 & 部署</h3><ul>
-        <li>独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿（雷锋网）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>Show HN: Dockhold – Tell your AI tool "put this online" and the app stays on（Hacker News）</li>
-        <li>Aidlab 2 – a health tracker with a POSIX-like shell（Hacker News）</li>
-        <li>Paintings, Creative Destruction and Generative AI（Hacker News）</li>
-        <li>GitHub Trending: MervinPraison /
 
-      PraisonAI（GitHub Trending）</li>
-        <li>GitHub Trending: hindsightai /
-
-      hindsight（GitHub Trending）</li>
-        <li>GitHub Trending: kaifcodec /
-
-      user-scanner（GitHub Trending）</li>
-        <li>GitHub Trending: VectifyAI /
-
-      PageIndex（GitHub Trending）</li>
-        </ul>
-        <h3>🌍 海外参考</h3><ul>
-        <li>Google may have paused its work with data labeling startup Mercor（TechCrunch）</li>
-        <li>Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers（TechCrunch）</li>
-        <li>OpenAI reportedly sees major revenue slowdown（TechCrunch）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2（量子位）</li>
-        <li>无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地（量子位）</li>
-        <li>采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027（量子位）</li>
-        <li>OpenAI证明π与e代数独立，只用21页（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
