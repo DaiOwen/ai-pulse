@@ -5,10 +5,59 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <item>
+      <title>🌙 晚间版 — 2026-12-21（机器人将有数字身份，《机器人产品标识码》 + 论文被引超10万次！普林斯顿教授刘壮开源 + OpenAI智能体大失控！让你搞芯片跑去 + In India, astrology ）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-21-evening.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-21-evening.html</guid>
+      <pubDate>Mon, 21 Dec 2026 20:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>机器人将有数字身份，《机器人产品标识码》国标正式发布（钛媒体）</li>
+        <li>苹果 iOS 27.3 正式版发布：Apple 智能中国首秀，增强 iPhone Duo（IT之家）</li>
+        <li>小米 2026 年度收官之作：Xiaomi 18 发布，搭载骁龙 8E6 芯片 + 徕卡“双 2 亿”影像，5499 元起（IT之家）</li>
+        </ul>
+        <h3>🛠️ 工具 & 部署</h3><ul>
+        <li>OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线（量子位）</li>
+        </ul>
+        <h3>💼 应用落地</h3><ul>
+        <li>第九届全球人工智能与机器人大会（雷锋网）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>What are you renting when you pay for Claude?（Hacker News）</li>
+        <li>AI can double your lifespan (terms and conditions apply) [video]（Hacker News）</li>
+        <li>Humanistic AI: A manifesto for engineering in the age of the singularity（Hacker News）</li>
+        <li>The Malware Iran Used to Hack US Water Utilities Was Likely AI-Coded（Hacker News）</li>
+        <li>GitHub Trending: sickn33 /
+
+      agentic-awesome-skills（GitHub Trending）</li>
+        <li>GitHub Trending: SnailSploit /
+
+      Claude-Red（GitHub Trending）</li>
+        <li>GitHub Trending: livekit /
+
+      agents（GitHub Trending）</li>
+        <li>GitHub Trending: 0x4m4 /
+
+      hexstrike-ai（GitHub Trending）</li>
+        </ul>
+        <h3>🌍 海外参考</h3><ul>
+        <li>In India, astrology apps have overtaken dating apps, with a boost from AI（TechCrunch）</li>
+        <li>&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’（TechCrunch）</li>
+        <li>Timothée Chalamet closes SNL with a plea for AI guardrails（TechCrunch）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得（量子位）</li>
+        <li>乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车（量子位）</li>
+        <li>多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027（量子位）</li>
+        <li>A社对外限速对内放行，下一代Opus不许外人用于大模型预训练（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>🌙 晚间版 — 2026-12-20（刚刚，谷歌发布新一代Gemini：为并行 + 论文被引超10万次！普林斯顿教授刘壮开源 + FAA whistleblower sa）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-12-20-evening.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-20-evening.html</guid>
@@ -365,53 +414,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>🌙 晚间版 — 2026-12-14（2026年度AI十大趋势发布｜量子位智库 + GPT-6.3 Astra发布！打通原生 + 独家丨AI 服装平台 CREABRA 启 + Claude users’ bigges）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-14-evening.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-14-evening.html</guid>
-      <pubDate>Mon, 14 Dec 2026 20:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>2026年度AI十大趋势发布｜量子位智库（量子位）</li>
-        <li>谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的（量子位）</li>
-        <li>OpenAI 发布扩展黎曼猜想证明（Solidot）</li>
-        <li>小米 2026 年度收官之作：Xiaomi 18 发布，搭载骁龙 8E6 芯片 + 徕卡“双 2 亿”影像，5499 元起（IT之家）</li>
-        </ul>
-        <h3>🛠️ 工具 & 部署</h3><ul>
-        <li>独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿（雷锋网）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>Openbrowser-AI solved all 48 levels of I'm Not a Robot Game UNDER 1 MINUTE（Hacker News）</li>
-        <li>Show HN: Agentscm.ai – less agent rework and runner minutes for CI/CD（Hacker News）</li>
-        <li>Pure-Rust 3D modeling engine for AI agents（Hacker News）</li>
-        <li>AI Is Just Digital Plastic（Hacker News）</li>
-        <li>What Ails Flipkart?（Hacker News）</li>
-        <li>GitHub Trending: MervinPraison /
 
-      PraisonAI（GitHub Trending）</li>
-        <li>GitHub Trending: hindsightai /
-
-      hindsight（GitHub Trending）</li>
-        <li>GitHub Trending: kaifcodec /
-
-      user-scanner（GitHub Trending）</li>
-        <li>GitHub Trending: VectifyAI /
-
-      PageIndex（GitHub Trending）</li>
-        </ul>
-        <h3>🌍 海外参考</h3><ul>
-        <li>Claude users’ biggest request is AI safety（TechCrunch）</li>
-        <li>There&#8217;s more to the AI viking slop that&#8217;s circulating the internet（TechCrunch）</li>
-        <li>Researchers found that video games like Tetris can hinder AI cyberattacks（TechCrunch）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2（量子位）</li>
-        <li>OpenAI好大的瓜，奥特曼又要失位CEO了…（量子位）</li>
-        <li>百度集团副总裁王颖：从个人到组织，迈向超级智能｜MEET2027（量子位）</li>
-        <li>经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
