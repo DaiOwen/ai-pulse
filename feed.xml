@@ -5,10 +5,50 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+      <title>🌙 晚间版 — 2026-12-22（《中国具身智能商业化报告（2026）》发 + 清华团队等20余家机构开源RUABenc + Microsoft CEO blasts）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-22-evening.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-22-evening.html</guid>
+      <pubDate>Tue, 22 Dec 2026 20:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓（量子位）</li>
+        <li>20 小时 AI 迭代对标 20 年行业进展，逆矩阵发布自研芯片设计框架 PhysisSilicon（雷锋网）</li>
+        <li>机器人将有数字身份，《机器人产品标识码》国标正式发布（钛媒体）</li>
+        <li>月之暗面首个 Flash 模型发布（IT之家）</li>
+        <li>iOS / iPadOS 27.3.1 正式版发布：苹果修复 3 大漏洞，推荐 iPhone 11 及后续机型尽快升级（IT之家）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>250% More Concurrent Requests: Optimizing DeepSeek-v4.1-Flash on an AI Appliance（Hacker News）</li>
+        <li>Claude won't finish an XSS audit on my own website without "Defense Access"（Hacker News）</li>
+        <li>Weird-silicon AI experiments: neural nets inside H.264 decoders（Hacker News）</li>
+        <li>Major eSIM providers Airalo and Saily experience outage（Hacker News）</li>
+        <li>The dangers of AI, imagined in the age of steam（Hacker News）</li>
+        <li>GitHub Trending: ZhuLinsen /
+
+      daily_stock_analysis（GitHub Trending）</li>
+        <li>GitHub Trending: microsoft /
+
+      agent-governance-toolkit（GitHub Trending）</li>
+        </ul>
+        <h3>🌍 海外参考</h3><ul>
+        <li>Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it（TechCrunch）</li>
+        <li>Google blames &#8216;editorial lapse&#8217; for deleted blog post on AI search and traffic declines（TechCrunch）</li>
+        <li>Anthropic releases new Sonnet and Opus models with enhanced 3D skills（TechCrunch）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体（量子位）</li>
+        <li>GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方（量子位）</li>
+        <li>AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了（量子位）</li>
+        <li>国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>🌙 晚间版 — 2026-12-21（机器人将有数字身份，《机器人产品标识码》 + 论文被引超10万次！普林斯顿教授刘壮开源 + OpenAI智能体大失控！让你搞芯片跑去 + In India, astrology ）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-12-21-evening.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-21-evening.html</guid>
@@ -369,50 +409,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>🌙 晚间版 — 2026-12-15（阿里发布世界模型HappyOyster  + 正行创新开源Lento 1.0，真机端到 + 从云端到终端，Soul、华为云、元汐联合 + Perplexity raises at）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-15-evening.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-15-evening.html</guid>
-      <pubDate>Tue, 15 Dec 2026 20:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应（量子位）</li>
-        <li>AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单（量子位）</li>
-        <li>OpenAI 发布扩展黎曼猜想证明（Solidot）</li>
-        <li>苹果 iOS 27.3 正式版发布：Apple 智能中国首秀，增强 iPhone Duo（IT之家）</li>
-        <li>苹果 macOS 27.3 正式版发布：首次原生支持实时活动，Safari 新增垂直标签（IT之家）</li>
-        </ul>
-        <h3>🛠️ 工具 & 部署</h3><ul>
-        <li>从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案（量子位）</li>
-        <li>首发｜一人看护6台机器人，行元智能用“人机共驾”推进机器人规模化部署（钛媒体）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>AI never wants us to stop（Hacker News）</li>
-        <li>Distilling 45k AI-detector scans to a 294MB CPU ONNX model (and an INT8 bug)（Hacker News）</li>
-        <li>AI systems tasked with cyber-attacks can be distracted with video games（Hacker News）</li>
-        <li>GitHub Trending: NousResearch /
 
-      hermes-agent（GitHub Trending）</li>
-        <li>GitHub Trending: Jakeschincariol /
-
-      youtube-agent-skill（GitHub Trending）</li>
-        <li>GitHub Trending: VectifyAI /
-
-      PageIndex（GitHub Trending）</li>
-        </ul>
-        <h3>🌍 海外参考</h3><ul>
-        <li>Perplexity raises at $35B valuation with participation from Nvidia（TechCrunch）</li>
-        <li>OpenAI&#8217;s Skydive offers high-speed voice-controlled computer use（TechCrunch）</li>
-        <li>Kara raises $8.2M to cool AI chips with lab-grown diamonds（TechCrunch）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍（量子位）</li>
-        <li>倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了（量子位）</li>
-        <li>百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山（量子位）</li>
-        <li>AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
