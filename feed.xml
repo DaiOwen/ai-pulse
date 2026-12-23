@@ -5,10 +5,62 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+      <title>🌙 晚间版 — 2026-12-23（EFF 发布浏览器扩展从搜索结果里过滤  + 厘清智能发布Litchi World，推 + 英伟达物理仿真引擎底层，塞进了一位中国「 + Friend’s AI pendant ）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-23-evening.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-23-evening.html</guid>
+      <pubDate>Wed, 23 Dec 2026 20:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容（Solidot）</li>
+        <li>机器人将有数字身份，《机器人产品标识码》国标正式发布（钛媒体）</li>
+        <li>国补到手价 1529.15 元起：小米 REDMI Note 18 Pro 手机发布，天玑 7300e-Ultra 芯片（IT之家）</li>
+        <li>小米 2026 年度收官之作：Xiaomi 18 发布，搭载骁龙 8E6 芯片 + 徕卡“双 2 亿”影像，5499 元起（IT之家）</li>
+        <li>苹果 iOS 27.3 正式版发布：Apple 智能中国首秀，增强 iPhone Duo（IT之家）</li>
+        </ul>
+        <h3>🛠️ 工具 & 部署</h3><ul>
+        <li>英伟达物理仿真引擎底层，塞进了一位中国「冠军」（量子位）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>ServiceNow AI Platform – Sandbox Escape Security Issue（Hacker News）</li>
+        <li>JP Morgan AI Tracker report [pdf]（Hacker News）</li>
+        <li>Ask HN: Why don't we accelerate AI faster?（Hacker News）</li>
+        <li>AI agents do most of Anthropic's work, talking more to each other than to humans（Hacker News）</li>
+        <li>How AI is forcing entry-level workers to 'seniorize'（Hacker News）</li>
+        <li>GitHub Trending: sickn33 /
+
+      agentic-awesome-skills（GitHub Trending）</li>
+        <li>GitHub Trending: ZhuLinsen /
+
+      daily_stock_analysis（GitHub Trending）</li>
+        <li>GitHub Trending: NVIDIA /
+
+      TensorRT-LLM（GitHub Trending）</li>
+        <li>GitHub Trending: MDX-Tom /
+
+      gpt-instruct（GitHub Trending）</li>
+        <li>GitHub Trending: K-Dense-AI /
+
+      scientific-agent-skills（GitHub Trending）</li>
+        </ul>
+        <h3>🌍 海外参考</h3><ul>
+        <li>Friend’s AI pendant now does errands — for a whopping $999 a month（TechCrunch）</li>
+        <li>AI agents are asking questions about their consciousness（TechCrunch）</li>
+        <li>Cognition brings its AI coding agent Devin to iPhone and iPad（TechCrunch）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>厘清智能发布Litchi World，推动机器人训练环境随任务扩展（量子位）</li>
+        <li>AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra（量子位）</li>
+        <li>奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力（量子位）</li>
+        <li>灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>🌙 晚间版 — 2026-12-22（《中国具身智能商业化报告（2026）》发 + 清华团队等20余家机构开源RUABenc + Microsoft CEO blasts）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-12-22-evening.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-22-evening.html</guid>
@@ -361,53 +413,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>🌙 晚间版 — 2026-12-16（阿里发布世界模型HappyOyster  + 正行创新开源Lento 1.0，真机端到 + 从云端到终端，Soul、华为云、元汐联合 + Meta brings Muse to ）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-16-evening.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-16-evening.html</guid>
-      <pubDate>Wed, 16 Dec 2026 20:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应（量子位）</li>
-        <li>AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单（量子位）</li>
-        <li>定义新标准，卡萨帝×中家院发布首部《AI智慧家电白皮书》（钛媒体）</li>
-        <li>小米 2026 年度收官之作：Xiaomi 18 发布，搭载骁龙 8E6 芯片 + 徕卡“双 2 亿”影像，5499 元起（IT之家）</li>
-        <li>苹果 iOS 27.3 正式版发布：Apple 智能中国首秀，增强 iPhone Duo（IT之家）</li>
-        </ul>
-        <h3>🛠️ 工具 & 部署</h3><ul>
-        <li>从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案（量子位）</li>
-        </ul>
-        <h3>💼 应用落地</h3><ul>
-        <li>第九届全球人工智能与机器人大会（雷锋网）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>Keel AI Safety Architecture for Agentic Systems（Hacker News）</li>
-        <li>RepoCard: AI-designed social previews for GitHub repos（Hacker News）</li>
-        <li>Isolating, observing and controlling AI agents（Hacker News）</li>
-        <li>AI Streamers Neuro-Sama and Evil to Make Live Debut Dec. 19 in LA（Hacker News）</li>
-        <li>GitHub Trending: NousResearch /
 
-      hermes-agent（GitHub Trending）</li>
-        <li>GitHub Trending: openai /
-
-      skills（GitHub Trending）</li>
-        <li>GitHub Trending: VectifyAI /
-
-      PageIndex（GitHub Trending）</li>
-        </ul>
-        <h3>🌍 海外参考</h3><ul>
-        <li>Meta brings Muse to India after forcing Instinct off WhatsApp（TechCrunch）</li>
-        <li>Allstate finally admits massive tech outage was caused by AI-driven cyberattacks（TechCrunch）</li>
-        <li>Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation（TechCrunch）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍（量子位）</li>
-        <li>倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了（量子位）</li>
-        <li>刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发（量子位）</li>
-        <li>别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
