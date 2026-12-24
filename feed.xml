@@ -5,10 +5,63 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <item>
+      <title>🌙 晚间版 — 2026-12-24（物原科技发布 TensorAxiom，推 + AGI生命科学决战打响！国产125B模型 + 英伟达物理仿真引擎底层，塞进了一位中国「 + Inside Anthropic, AI）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-24-evening.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-24-evening.html</guid>
+      <pubDate>Thu, 24 Dec 2026 20:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代（量子位）</li>
+        <li>EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容（Solidot）</li>
+        <li>机器人将有数字身份，《机器人产品标识码》国标正式发布（钛媒体）</li>
+        <li>小米 2026 年度收官之作：Xiaomi 18 发布，搭载骁龙 8E6 芯片 + 徕卡“双 2 亿”影像，5499 元起（IT之家）</li>
+        <li>苹果 iOS 27.3 正式版发布：Apple 智能中国首秀，增强 iPhone Duo（IT之家）</li>
+        </ul>
+        <h3>🛠️ 工具 & 部署</h3><ul>
+        <li>英伟达物理仿真引擎底层，塞进了一位中国「冠军」（量子位）</li>
+        </ul>
+        <h3>💼 应用落地</h3><ul>
+        <li>华为 nova 17 系列手机处理器信息曝光，View 阔直板有望首发麒麟 9015S 芯片（IT之家）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>Kansas and Missouri Declare State of Emergency over AI Cyberattacks（Hacker News）</li>
+        <li>Show HN: AIMath – AI math solver with step-by-step solutions and LaTeX editor（Hacker News）</li>
+        <li>Anthropic's New AI Research Data Looks Remarkably Similar to OpenAI and Google's（Hacker News）</li>
+        <li>GitHub Trending: vllm-project /
+
+      vllm（GitHub Trending）</li>
+        <li>GitHub Trending: huggingface /
+
+      transformers（GitHub Trending）</li>
+        <li>GitHub Trending: sickn33 /
+
+      agentic-awesome-skills（GitHub Trending）</li>
+        <li>GitHub Trending: Lightning-AI /
+
+      pytorch-lightning（GitHub Trending）</li>
+        <li>GitHub Trending: deepspeedai /
+
+      DeepSpeed（GitHub Trending）</li>
+        </ul>
+        <h3>🌍 海外参考</h3><ul>
+        <li>Inside Anthropic, AI agents run the show and humans try to catch up（TechCrunch）</li>
+        <li>Palo Alto Networks to acquire Terra Security to tackle AI security threats（TechCrunch）</li>
+        <li>Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off（TechCrunch）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra（量子位）</li>
+        <li>奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力（量子位）</li>
+        <li>面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来（量子位）</li>
+        <li>WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>🌙 晚间版 — 2026-12-23（EFF 发布浏览器扩展从搜索结果里过滤  + 厘清智能发布Litchi World，推 + 英伟达物理仿真引擎底层，塞进了一位中国「 + Friend’s AI pendant ）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-12-23-evening.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-23-evening.html</guid>
@@ -371,47 +424,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>🌙 晚间版 — 2026-12-17（AI迈向持续在线，模思智能发布MOSS- + 浙大博士的JEPA还没发，开源复现版本都 + How Higgsfield built）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-17-evening.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-17-evening.html</guid>
-      <pubDate>Thu, 17 Dec 2026 20:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>AI迈向持续在线，模思智能发布MOSS-Live 1.1（量子位）</li>
-        <li>华为云携手任意门、元汐发布多场景交互AI硬件解决方案（量子位）</li>
-        <li>SuperMimic作者廖洽源开源roto，让动作重定向不再穿模（雷锋网）</li>
-        <li>碎纸机不再安全？20 分钟还原私密文件残渣，GPT-6.3 Astra 突破了什么？（雷锋网）</li>
-        <li>小米 2026 年度收官之作：Xiaomi 18 发布，搭载骁龙 8E6 芯片 + 徕卡“双 2 亿”影像，5499 元起（IT之家）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>Local-first calls where each character is a distinct AI inference（Hacker News）</li>
-        <li>GPT-6.3 Astra can guess your phone password from a video（Hacker News）</li>
-        <li>States Sue AI Developers over 'Increasingly Dangerous' Models（Hacker News）</li>
-        <li>Edit Image Text AI: replace text in existing photos, screenshots, and posters（Hacker News）</li>
-        <li>GitHub Trending: jamwithai /
 
-      production-agentic-rag-course（GitHub Trending）</li>
-        <li>GitHub Trending: beenuar /
-
-      AiSOC（GitHub Trending）</li>
-        <li>GitHub Trending: wagtail /
-
-      wagtail（GitHub Trending）</li>
-        </ul>
-        <h3>🌍 海外参考</h3><ul>
-        <li>How Higgsfield built a fast-growing business around AI video（TechCrunch）</li>
-        <li>Meta&#8217;s Muse can now make images and videos, so brace for holiday AI slop（TechCrunch）</li>
-        <li>Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive（TechCrunch）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>浙大博士的JEPA还没发，开源复现版本都有2个了（量子位）</li>
-        <li>刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发（量子位）</li>
-        <li>别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027（量子位）</li>
-        <li>OpenAI Skydive刚发就被逆向！GitHub光速6.3k星（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
