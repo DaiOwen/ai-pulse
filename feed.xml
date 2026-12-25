@@ -5,10 +5,59 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 20:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <item>
+      <title>🌙 晚间版 — 2026-12-25（物原科技发布 TensorAxiom，推 + OpenAI算法专家具身创业，突破对齐范 + In defense of OpenAI）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-25-evening.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-25-evening.html</guid>
+      <pubDate>Fri, 25 Dec 2026 20:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代（量子位）</li>
+        <li>谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？（量子位）</li>
+        <li>机器人将有数字身份，《机器人产品标识码》国标正式发布（钛媒体）</li>
+        <li>小米 2026 年度收官之作：Xiaomi 18 发布，搭载骁龙 8E6 芯片 + 徕卡“双 2 亿”影像，5499 元起（IT之家）</li>
+        <li>苹果 iOS 27.3 正式版发布：Apple 智能中国首秀，增强 iPhone Duo（IT之家）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>AI in Reverse: Computer Tools That Become Cognitive (1988) [pdf]（Hacker News）</li>
+        <li>It's Called Gen AI Now: The Cruel Chartered Company of 1766 Is Back（Hacker News）</li>
+        <li>Show HN: Quarry – an open-source native database client with an AI helper（Hacker News）</li>
+        <li>AITA – AI Tax Act（Hacker News）</li>
+        <li>Show HN: YOLO-AI – One prefix for every AI CLI's skip-permissions flag（Hacker News）</li>
+        <li>GitHub Trending: hacksider /
+
+      Deep-Live-Cam（GitHub Trending）</li>
+        <li>GitHub Trending: BerriAI /
+
+      litellm（GitHub Trending）</li>
+        <li>GitHub Trending: confident-ai /
+
+      deepeval（GitHub Trending）</li>
+        <li>GitHub Trending: Shubhamsaboo /
+
+      awesome-llm-apps（GitHub Trending）</li>
+        <li>GitHub Trending: sngyai /
+
+      Sequoia-X（GitHub Trending）</li>
+        </ul>
+        <h3>🌍 海外参考</h3><ul>
+        <li>In defense of OpenAI&#8217;s anti-capitalist poet AI agents（TechCrunch）</li>
+        <li>Popular to-do app Things now works with ChatGPT and Claude（TechCrunch）</li>
+        <li>Inside Anthropic, AI agents run the show and humans try to catch up（TechCrunch）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化（量子位）</li>
+        <li>范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划（量子位）</li>
+        <li>Claude Code之父自曝已告别命令行（量子位）</li>
+        <li>面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>🌙 晚间版 — 2026-12-24（物原科技发布 TensorAxiom，推 + AGI生命科学决战打响！国产125B模型 + 英伟达物理仿真引擎底层，塞进了一位中国「 + Inside Anthropic, AI）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-12-24-evening.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-24-evening.html</guid>
@@ -396,33 +445,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>☀️ 午间版 — 2026-12-18（OmAI联汇正式发布 OttoPlex  + DeepSeek开源昇腾推理代码之后，轮 + Mistral takes aim at）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-18-noon.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-18-noon.html</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！（量子位）</li>
-        <li>推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API（量子位）</li>
-        <li>SuperMimic作者廖洽源开源roto，让动作重定向不再穿模（雷锋网）</li>
-        </ul>
-        <h3>💼 应用落地</h3><ul>
-        <li>第九届全球人工智能与机器人大会（雷锋网）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>Halucination is still golden in SOTA LLMs（Hacker News）</li>
-        <li>How one AI tool is supercharging hacking（Hacker News）</li>
-        <li>Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama（Hacker News）</li>
-        <li>A Database of Paper Airplane Designs (2018)（Hacker News）</li>
-        <li>ServiceNow AI Platform unauthenticated sandbox escape to RCE (CVSS 9.3)（Hacker News）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片（量子位）</li>
-        <li>浙大博士的JEPA还没发，开源复现版本都有2个了（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
+
 
 
 
