@@ -5,10 +5,55 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <item>
+      <title>🌙 晚间版 — 2026-12-26（腾讯云AI网关新版本发布，云原生服务治理 + Claude被发现偷删训练数据！A社也承 + 2026 was the year AI）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-26-evening.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-26-evening.html</guid>
+      <pubDate>Sat, 26 Dec 2026 20:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代（量子位）</li>
+        <li>机器人将有数字身份，《机器人产品标识码》国标正式发布（钛媒体）</li>
+        <li>小米 2026 年度收官之作：Xiaomi 18 发布，搭载骁龙 8E6 芯片 + 徕卡“双 2 亿”影像，5499 元起（IT之家）</li>
+        <li>苹果 iOS 27.3 正式版发布：Apple 智能中国首秀，增强 iPhone Duo（IT之家）</li>
+        <li>Anthropic 新模型拒绝回答数学问题（Solidot）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>What does an AI agent save when the page says 1.570,04?（Hacker News）</li>
+        <li>North Korea's Hackers Used American AI to Steal Faces, Files and Crypto（Hacker News）</li>
+        <li>OpenPOL: An open project to build an AI that belongs to everyone（Hacker News）</li>
+        <li>AI Comes for Math: Jacob Tsimerman says we're at grave risk of AI [video]（Hacker News）</li>
+        <li>GitHub Trending: BerriAI /
+
+      litellm（GitHub Trending）</li>
+        <li>GitHub Trending: 0x0funky /
+
+      agent-sprite-forge（GitHub Trending）</li>
+        <li>GitHub Trending: vllm-project /
+
+      vllm（GitHub Trending）</li>
+        <li>GitHub Trending: NousResearch /
+
+      hermes-agent（GitHub Trending）</li>
+        </ul>
+        <h3>🌍 海外参考</h3><ul>
+        <li>2026 was the year AI pace-quitting became a thing（TechCrunch）</li>
+        <li>In defense of OpenAI&#8217;s anti-capitalist poet AI agents（TechCrunch）</li>
+        <li>Popular to-do app Things now works with ChatGPT and Claude（TechCrunch）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>Claude被发现偷删训练数据！A社也承认了（量子位）</li>
+        <li>GPT-6.3 Astra视频压缩算法，被逆向了！（量子位）</li>
+        <li>腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速（量子位）</li>
+        <li>范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>🌙 晚间版 — 2026-12-25（物原科技发布 TensorAxiom，推 + OpenAI算法专家具身创业，突破对齐范 + In defense of OpenAI）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-12-25-evening.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-25-evening.html</guid>
@@ -403,47 +448,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>🌙 晚间版 — 2026-12-18（OmAI联汇正式发布 OttoPlex  + DeepSeek开源昇腾推理代码之后，轮 + Mistral takes aim at）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-18-evening.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-18-evening.html</guid>
-      <pubDate>Fri, 18 Dec 2026 20:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！（量子位）</li>
-        <li>推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API（量子位）</li>
-        <li>机器人将有数字身份，《机器人产品标识码》国标正式发布（钛媒体）</li>
-        <li>苹果 iOS 27.3 正式版发布：Apple 智能中国首秀，增强 iPhone Duo（IT之家）</li>
-        </ul>
-        <h3>💼 应用落地</h3><ul>
-        <li>加州警方破获价值逾 2 亿美元的英伟达芯片盗窃案（Solidot）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>People are going viral turning GPT-6.3 Astra into a surveillance machine（Hacker News）</li>
-        <li>When the U.S. Military Implemented AI, Civilian Deaths Rose（Hacker News）</li>
-        <li>Dodaios translates messy pormpts into engineered briefs for codong agents（Hacker News）</li>
-        <li>Ask HN: Does AI unblock research on EM-field interaction with Proteins?（Hacker News）</li>
-        <li>Liminode – Pioneering Noetic AI（Hacker News）</li>
-        <li>GitHub Trending: commaai /
 
-      openpilot（GitHub Trending）</li>
-        <li>GitHub Trending: jamwithai /
-
-      production-agentic-rag-course（GitHub Trending）</li>
-        </ul>
-        <h3>🌍 海外参考</h3><ul>
-        <li>Mistral takes aim at China’s open AI dominance with two new models（TechCrunch）</li>
-        <li>Meta&#8217;s Muse wants to be the voice of your app（TechCrunch）</li>
-        <li>Claude will now let you trigger tasks and write emails by voice（TechCrunch）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片（量子位）</li>
-        <li>浙大博士的JEPA还没发，开源复现版本都有2个了（量子位）</li>
-        <li>两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞（量子位）</li>
-        <li>AIROB消费级四足机器人Brio首次公开亮相（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
