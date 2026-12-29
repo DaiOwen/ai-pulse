@@ -5,10 +5,49 @@
     <link>https://daiowen.github.io/ai-pulse/</link>
     <description>面向中国 AI 开发工程师的每日 AI 新闻智能聚合。每天 08:00 / 12:00 / 20:00 三次自动更新，覆盖大模型动态、工具部署、政策合规、应用落地、开源热度。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:00:00 +0800</lastBuildDate>
     <atom:link href="https://daiowen.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml"/>
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <item>
+      <title>🌙 晚间版 — 2026-12-29（国产算力筑基低空经济：太初元碁助力三大低 + DeepSeek“才华埋昨天”作者拒绝大 + AI&#8217;s gift to w）</title>
+      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-29-evening.html</link>
+      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-29-evening.html</guid>
+      <pubDate>Tue, 29 Dec 2026 20:00:00 +0800</pubDate>
+      <description><![CDATA[
+        <h3>🤖 大模型动态</h3><ul>
+        <li>国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布（量子位）</li>
+        <li>360首次起底“打金”攻击，发布金融行业专项AI安全防护方案（量子位）</li>
+        <li>突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答（量子位）</li>
+        <li>openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本（量子位）</li>
+        <li>机器人将有数字身份，《机器人产品标识码》国标正式发布（钛媒体）</li>
+        </ul>
+        <h3>🔥 开源热度</h3><ul>
+        <li>US AI regulations, from principles to (a lack of) actions（Hacker News）</li>
+        <li>Show HN: The Climb, a benchmark for autonomous AI research（Hacker News）</li>
+        <li>We analyzed 53,002 AI citations: 88.8% of paid guest-post domains got zero（Hacker News）</li>
+        <li>Show HN: Japan AI List, an Automatic Tracker and Directory of Japan's AI Market（Hacker News）</li>
+        <li>GitHub Trending: Panniantong /
+
+      Agent-Reach（GitHub Trending）</li>
+        <li>GitHub Trending: Jakeschincariol /
+
+      youtube-agent-skill（GitHub Trending）</li>
+        </ul>
+        <h3>🌍 海外参考</h3><ul>
+        <li>AI&#8217;s gift to workers in 2027 could be more security holes to patch（TechCrunch）</li>
+        <li>Can a word-guessing game keep AI under control?（TechCrunch）</li>
+        <li>When OpenAI ships your roadmap: 5 lessons for AI founders in 2027（TechCrunch）</li>
+        </ul>
+        <h3>💰 产业动态</h3><ul>
+        <li>DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代（量子位）</li>
+        <li>20%任务吃掉80%Token预算！大模型算账指南来了（量子位）</li>
+        <li>用iPhone直接开发App，OpenAI新功能把Mac省了（量子位）</li>
+        <li>MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务（量子位）</li>
+        </ul>
+      ]]></description>
+    </item>
+
+<item>
       <title>🌙 晚间版 — 2026-12-28（360首次起底“打金”攻击，发布金融行业 + 蚂蚁百灵发布 Ling-3.3-flas + Trump warns Republic）</title>
       <link>https://daiowen.github.io/ai-pulse/archive/2026-12-28-evening.html</link>
       <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-28-evening.html</guid>
@@ -441,37 +480,7 @@
       ]]></description>
     </item>
 
-<item>
-      <title>☀️ 午间版 — 2026-12-20（刚刚，谷歌发布新一代Gemini：为并行 + DeepSeek开源昇腾推理代码之后，轮 + FAA whistleblower sa）</title>
-      <link>https://daiowen.github.io/ai-pulse/archive/2026-12-20-noon.html</link>
-      <guid isPermaLink="true">https://daiowen.github.io/ai-pulse/archive/2026-12-20-noon.html</guid>
-      <pubDate>Sun, 20 Dec 2026 12:00:00 +0800</pubDate>
-      <description><![CDATA[
-        <h3>🤖 大模型动态</h3><ul>
-        <li>刚刚，谷歌发布新一代Gemini：为并行开发而生（量子位）</li>
-        <li>刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创（量子位）</li>
-        <li>推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API（量子位）</li>
-        </ul>
-        <h3>💼 应用落地</h3><ul>
-        <li>加州警方破获价值逾 2 亿美元的英伟达芯片盗窃案（Solidot）</li>
-        </ul>
-        <h3>🔥 开源热度</h3><ul>
-        <li>Nora AI chatbot refuses to say who won 2020 and 2024 elections（Hacker News）</li>
-        <li>Show HN: CapyRun – Turn plain-language tasks into local, sandboxed AI apps（Hacker News）</li>
-        <li>A new way to learn with AI（Hacker News）</li>
-        <li>GitHub Trending: sickn33 /
 
-      agentic-awesome-skills（GitHub Trending）</li>
-        <li>GitHub Trending: commaai /
-
-      openpilot（GitHub Trending）</li>
-        </ul>
-        <h3>💰 产业动态</h3><ul>
-        <li>DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片（量子位）</li>
-        <li>绷，GPT-6.3 Astra学会汽修了，听声就能修。。。（量子位）</li>
-        </ul>
-      ]]></description>
-    </item>
 
 
 
